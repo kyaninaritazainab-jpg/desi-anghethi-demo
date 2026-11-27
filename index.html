@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desi Anghethi | Authentic Desi Food</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff8ed;
+  color: #302016;
+}
+
+header {
+  background: #25150e;
+  color: white;
+  text-align: center;
+  padding: 25px 12px;
+}
+
+header h1 {
+  color: #e9ad51;
+  font-size: 36px;
+}
+
+header p {
+  margin: 10px;
+  font-size: 18px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 17px;
+}
+
+.hero {
+  min-height: 420px;
+  background:
+  linear-gradient(#0008,#0008),
+  url("https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=1200");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 15px;
+  color: white;
+}
+
+.hero h2 {
+  font-size: 38px;
+  color: #ffcb75;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #d58b36;
+  color: white;
+  padding: 13px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  padding: 55px 15px;
+  text-align: center;
+}
+
+h2 {
+  color: #873f20;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+#about p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+.food-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.food {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0001;
+}
+
+.food img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.food h3 {
+  margin: 14px;
+  color: #69351d;
+}
+
+.food p {
+  color: #a35b24;
+  font-weight: bold;
+}
+
+#gallery {
+  background: #f0dfc3;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 15px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+#contact {
+  background: #25150e;
+  color: white;
+}
+
+#contact h2 {
+  color: #e9ad51;
+}
+
+#contact p {
+  margin: 12px;
+  font-size: 18px;
+}
+
+footer {
+  background: #160d09;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+@media(max-width: 480px) {
+  header h1 {font-size: 29px;}
+  .hero h2 {font-size: 30px;}
+  nav a {margin: 6px; font-size: 15px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Desi Anghethi</h1>
+  <p>Authentic Desi Taste</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Welcome to Desi Anghethi</h2>
+  <p>Enjoy the Real Taste of Traditional Pakistani Food</p>
+  <a href="#menu" class="btn">Explore Our Menu</a>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Welcome to Desi Anghethi! We serve delicious
+    traditional Pakistani food, prepared with fresh
+    ingredients, authentic spices and lots of love.
+    Experience the true taste of desi cuisine.
+  </p>
+</section>
+
+<section id="menu">
+  <h2>Our Special Menu</h2>
+
+  <div class="food-list">
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500">
+      <h3>Chicken Karahi</h3>
+      <p>Rs. 1800</p>
+    </div>
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500">
+      <h3>Chicken Biryani</h3>
+      <p>Rs. 450</p>
+    </div>
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500">
+      <h3>BBQ Platter</h3>
+      <p>Rs. 2500</p>
+    </div>
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500">
+      <h3>Traditional Handi</h3>
+      <p>Rs. 1600</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Our Delicious Food</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500">
+    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Visit Us</h2>
+  <p>Desi Anghethi Restaurant</p>
+  <p>Contact us for reservations and orders.</p>
+  <p>Thank you for visiting!</p>
+</section>
+
+<footer>
+  <p>© 2026 Desi Anghethi | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
